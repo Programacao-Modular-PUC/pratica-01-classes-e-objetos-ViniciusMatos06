@@ -1,39 +1,32 @@
 
 package javaapplication1;
 
+import Exercicio2.Pessoa;
+
 import java.util.Scanner;
 
 public class Main {
 
-
     public static void main(String[] args) {
-            Scanner leitura = new Scanner(System.in);
-            Triangulo t1 = new Triangulo();
-            double valorC1,valorC2;
-            
-       System.out.println("Digite o valor do cateto 1");
-       valorC1 = leitura.nextDouble();
-       t1.setC1(valorC1);
-       System.out.println("Agora, digite o valor do cateto 2");
-       valorC2 = leitura.nextDouble();
-       t1.setC2(valorC2);
-      
-       System.out.println("Hipotenusa = "+ t1.CalculaHipotenusa());
-       
-       System.out.println("Digite o valor da altura");
-       double altura = leitura.nextDouble();
-       t1.setA(altura);
-       System.out.println("Digite o valor da altura");
-       double base = leitura.nextDouble();
-       t1.setB(base);
-      System.out.println("Area = "+ t1.CalculaArea());
-       
-       
-       
-       
-       
-       
-        
+
+        Scanner leitura = new Scanner(System.in);
+        Pessoa pessoa1 = new Pessoa();
+
+        System.out.println("Digite seu nome");
+        pessoa1.setNome(leitura.nextLine());
+        System.out.println("Digite seu sobrenome");
+       pessoa1.setSobrenome(leitura.nextLine());
+        System.out.print("Digite a idade: ");
+        pessoa1.setIdade(leitura.nextInt());
+        System.out.println("Seu peso: ");
+        pessoa1.setPeso(leitura.nextDouble());
+        System.out.println("Sua altura:  ");
+        pessoa1.setAltura(leitura.nextDouble());
+
+        pessoa1.CalculaIMC();
+        pessoa1.MostraIMC();
+        pessoa1.informaObesidade();
+
     }
     
 }
